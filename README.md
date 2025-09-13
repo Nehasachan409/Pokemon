@@ -1,6 +1,7 @@
-# Project Name
+# React Pokemon App
 
-**Pokemon App:** A React App using PokéAPI to browse and search for Pokémon with detailed information.
+A **React-based Pokémon Application** built with **Vite**, allowing users to browse, search, and view detailed information about Pokémon.  
+The app fetches data from the **PokéAPI** and displays Pokémon types, abilities, stats, and images in an interactive and visually appealing interface.
 
 ---
 
@@ -11,15 +12,16 @@
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 
-*(Add more badges if using other tools like Redux, Tailwind, Firebase, etc.)*
-
 ---
 
 ### 🚀 Features
 
-- Feature 1: e.g., Add new tasks / Search Pokémon / Get current weather.
-- Feature 2: e.g., Edit and delete items / View detailed Pokémon stats / Dynamic weather icons.
-- Feature 3: e.g., Responsive design, user-friendly interface.
+- Browse a list of Pokémon with pagination.  
+- Search for Pokémon by name.  
+- View detailed Pokémon information including **types, abilities, stats, and images**.  
+- Dynamic rendering of Pokémon images based on API data.  
+- Responsive and user-friendly interface.  
+- Built using **React Hooks** (`useState`, `useEffect`) for state management.
 
 ---
 
